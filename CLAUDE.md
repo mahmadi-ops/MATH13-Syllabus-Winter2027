@@ -34,11 +34,15 @@ and is not edited from here. What changed for Winter 2027:
   13-1 and 13-2, so showing it again is only a matter of uncommenting that
   line.
 
-Course materials are posted from the two companion repos, driven by the
-instructor's Posting Desk panel: completed lecture notes from
-`mahmadi-ops/M13-Mehdi` (whose `CLAUDE.md` is the desk rulebook), and
-skeletal notes, assignments, review sets, and solutions from
-`mahmadi-ops/M13-Skeletal-Notes`. This syllabus no longer carries a
+Course materials are posted from the two Winter 2027 companion repos:
+completed lecture notes from `mahmadi-ops/M13-W27`
+(https://mahmadi-ops.github.io/M13-W27/, whose `CLAUDE.md` is the desk
+rulebook), and skeletal notes, assignments, review sets, and solutions
+from `mahmadi-ops/M13-W27-Skeletal-Notes`
+(https://mahmadi-ops.github.io/M13-W27-Skeletal-Notes/). Every link this
+syllabus makes to course materials points at those two sites, not at the
+Fall 2026 books (M13-Mehdi, M13-Skeletal-Notes). Pages that are not
+posted yet (review sets, later sections) answer 404 until they are. This syllabus no longer carries a
 posted-materials log — the former "Posted Notes and Assignments" section
 and its row-maintenance scripts/workflows were removed at the
 instructor's request (Sep 2026), so posting actions do not touch this
