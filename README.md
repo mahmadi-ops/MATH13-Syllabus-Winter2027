@@ -36,7 +36,7 @@ All content lives in `source/`:
 | `source/policies.ptx` | Preserving the course's integrity |
 | `source/faq.ptx` | Frequently asked questions |
 | `source/university-policies.ptx` | University policy statements |
-| `source/review-vote.ptx` | Final exam review: topic vote (the last section) |
+| `source/review-vote.ptx` | Final exam review: topic vote (hidden for now; its include is commented out in `source/main.ptx`) |
 
 Anything still to be filled in is marked with a `TODO` comment in the
 source and shows up as "To be added" in the output.

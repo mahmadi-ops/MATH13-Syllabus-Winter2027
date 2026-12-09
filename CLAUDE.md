@@ -28,6 +28,11 @@ and is not edited from here. What changed for Winter 2027:
   `assets/grade-calculator-preview.png` is a screenshot of the calculator
   showing its example (the PDF prints it with a QR code); retake it if the
   calculator's look changes.
+- The last section, "Final Exam Review: Topic Vote" (`source/review-vote.ptx`,
+  with `assets/topic-vote.html`), is hidden at the instructor's request: its
+  include in `source/main.ptx` is commented out. The vote page already lists
+  13-1 and 13-2, so showing it again is only a matter of uncommenting that
+  line.
 
 Course materials are posted from the two companion repos, driven by the
 instructor's Posting Desk panel: completed lecture notes from

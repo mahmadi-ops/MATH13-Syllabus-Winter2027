@@ -23,7 +23,9 @@
     <xi:include href="./ai-policy.ptx" />
     <xi:include href="./faq.ptx" />
     <xi:include href="./university-policies.ptx" />
-    <xi:include href="./review-vote.ptx" />
+    <!-- The final exam review topic vote is hidden for Winter 2027 at the
+         instructor's request. To show it again, uncomment the include. -->
+    <!-- <xi:include href="./review-vote.ptx" /> -->
   </article>
 
 </pretext>
