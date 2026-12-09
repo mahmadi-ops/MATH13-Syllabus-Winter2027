@@ -125,8 +125,8 @@
           <label for="section">Section</label>
           <select id="section" aria-describedby="section-err">
             <option value="">Choose a section</option>
-            <option value="13-3">MATH 13-3</option>
-            <option value="13-4">MATH 13-4</option>
+            <option value="13-1">MATH 13-1</option>
+            <option value="13-2">MATH 13-2</option>
             <option value="other">Another section</option>
           </select>
         </div>
@@ -199,11 +199,11 @@
 <script>
 (function () {
   "use strict";
-  var TERM = "Fall 2026, Santa Clara University";
+  var TERM = "Winter 2027, Santa Clara University";
   /* Meeting times from the syllabus (table-sections); from/to are minutes after midnight. */
   var SECTIONS = {
-    "13-3": { name: "MATH 13-3", time: "M W F, 9:15 \u2013 10:20 AM", from: 555, to: 620 },
-    "13-4": { name: "MATH 13-4", time: "M W F, 10:30 \u2013 11:35 AM", from: 630, to: 695 }
+    "13-1": { name: "MATH 13-1", time: "M W F, 1:00 \u2013 2:05 PM", from: 780, to: 845 },
+    "13-2": { name: "MATH 13-2", time: "M W F, 10:30 \u2013 11:35 AM", from: 630, to: 695 }
   };
   var KEY = "math13-topic-vote";
   var el = function (id) { return document.getElementById(id); };

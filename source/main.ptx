@@ -3,12 +3,12 @@
 
   <docinfo>
     <directories external="../assets"/>
-    <document-id>ahmadi-math13-fall2026</document-id>
+    <document-id>ahmadi-math13-winter2027</document-id>
   </docinfo>
 
   <article xml:id="math13-syllabus">
     <title>MATH 13</title>
-    <subtitle>Fall Quarter 2026 <ndash/> Santa Clara University</subtitle>
+    <subtitle>Winter Quarter 2027 <ndash/> Santa Clara University</subtitle>
 
     <xi:include href="./frontmatter.ptx" />
 

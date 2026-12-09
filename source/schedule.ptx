@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <section xml:id="schedule">
-  <title>Fall 2026 Calendar and Important Dates</title>
+  <title>Winter 2027 Calendar and Important Dates</title>
 
   <p>
-    <xref ref="table-calendar"/> lists the key dates for Fall 2026. Week 1
-    begins on Monday, September 21. The three midterm exams and the final exam
+    <xref ref="table-calendar"/> lists the key dates for Winter 2027. Week 1
+    begins on Monday, January 4. The three midterm exams and the final exam
     are labeled <q>Exam</q> in the table.
   </p>
 
   <table xml:id="table-calendar">
-    <title>Fall 2026 week-by-week calendar</title>
+    <title>Winter 2027 week-by-week calendar</title>
     <tabular halign="left" top="minor" bottom="minor">
       <col width="12%"/>
       <col width="24%"/>
@@ -21,62 +21,60 @@
       </row>
       <row>
         <cell>1</cell>
-        <cell>Sep 21 <ndash/> 25</cell>
-        <cell>Monday, Sep 21 <mdash/> classes begin</cell>
+        <cell>Jan 4 <ndash/> 8</cell>
+        <cell>Monday, Jan 4 <mdash/> classes begin</cell>
       </row>
       <row>
         <cell>2</cell>
-        <cell>Sep 28 <ndash/> Oct 2</cell>
+        <cell>Jan 11 <ndash/> 15</cell>
         <cell></cell>
       </row>
       <row>
         <cell>3</cell>
-        <cell>Oct 5 <ndash/> 9</cell>
-        <cell>Friday, Oct 9 <mdash/> <alert>Exam #1</alert></cell>
+        <cell>Jan 18 <ndash/> 22</cell>
+        <cell>
+          <line>Monday, Jan 18 <mdash/> Martin Luther King Jr. Day; academic holiday, no class</line>
+          <line>Friday, Jan 22 <mdash/> <alert>Exam #1</alert></line>
+        </cell>
       </row>
       <row>
         <cell>4</cell>
-        <cell>Oct 12 <ndash/> 16</cell>
-        <cell>Monday, Oct 12 <mdash/> Indigenous Peoples' Day; academic holiday, no class</cell>
-      </row>
-      <row>
-        <cell>5</cell>
-        <cell>Oct 19 <ndash/> 23</cell>
-        <cell>Monday, Oct 19 <mdash/> last day to drop classes without a W, by 5 PM</cell>
-      </row>
-      <row>
-        <cell>6</cell>
-        <cell>Oct 26 <ndash/> 30</cell>
-        <cell>Friday, Oct 30 <mdash/> <alert>Exam #2</alert></cell>
-      </row>
-      <row>
-        <cell>7</cell>
-        <cell>Nov 2 <ndash/> 6</cell>
+        <cell>Jan 25 <ndash/> 29</cell>
         <cell></cell>
       </row>
       <row>
+        <cell>5</cell>
+        <cell>Feb 1 <ndash/> 5</cell>
+        <cell>Monday, Feb 1 <mdash/> last day to drop classes without a W, by 5 PM</cell>
+      </row>
+      <row>
+        <cell>6</cell>
+        <cell>Feb 8 <ndash/> 12</cell>
+        <cell>Friday, Feb 12 <mdash/> <alert>Exam #2</alert></cell>
+      </row>
+      <row>
+        <cell>7</cell>
+        <cell>Feb 15 <ndash/> 19</cell>
+        <cell>Monday, Feb 15 <mdash/> Presidents' Day; academic holiday, no class</cell>
+      </row>
+      <row>
         <cell>8</cell>
-        <cell>Nov 9 <ndash/> 13</cell>
-        <cell>Monday, Nov 9 <mdash/> last day to drop classes with a W, by 5 PM</cell>
+        <cell>Feb 22 <ndash/> 26</cell>
+        <cell>Monday, Feb 22 <mdash/> last day to drop classes with a W, by 5 PM</cell>
       </row>
       <row>
         <cell>9</cell>
-        <cell>Nov 16 <ndash/> 20</cell>
-        <cell>Friday, Nov 20 <mdash/> <alert>Exam #3</alert></cell>
-      </row>
-      <row>
-        <cell><mdash/></cell>
-        <cell>Nov 23 <ndash/> 27</cell>
-        <cell>Academic holiday, Thanksgiving week <mdash/> no classes</cell>
+        <cell>Mar 1 <ndash/> 5</cell>
+        <cell>Friday, Mar 5 <mdash/> <alert>Exam #3</alert></cell>
       </row>
       <row>
         <cell>10</cell>
-        <cell>Nov 30 <ndash/> Dec 4</cell>
-        <cell>Friday, Dec 4 <mdash/> classes end</cell>
+        <cell>Mar 8 <ndash/> 12</cell>
+        <cell>Friday, Mar 12 <mdash/> classes end</cell>
       </row>
       <row>
         <cell>Finals</cell>
-        <cell>Dec 7 <ndash/> 11</cell>
+        <cell>Mar 15 <ndash/> 19</cell>
         <cell><alert>Final Exam</alert> <mdash/> scheduled by the Registrar's Office; see <xref ref="table-final-exam"/></cell>
       </row>
     </tabular>
@@ -106,22 +104,23 @@
         <cell>Final exam</cell>
       </row>
       <row>
-        <cell>MATH 13-3</cell>
-        <cell>M W F, 9:15 AM</cell>
-        <cell>Wednesday, December 9, 9:10 AM <ndash/> 12:10 PM</cell>
+        <cell>MATH 13-1</cell>
+        <cell>M W F, 1:00 PM</cell>
+        <cell>Friday, March 19, 1:30 <ndash/> 4:30 PM</cell>
       </row>
       <row>
-        <cell>MATH 13-4</cell>
+        <cell>MATH 13-2</cell>
         <cell>M W F, 10:30 AM</cell>
-        <cell>Friday, December 11, 9:10 AM <ndash/> 12:10 PM</cell>
+        <cell>Monday, March 15, 9:10 AM <ndash/> 12:10 PM</cell>
       </row>
     </tabular>
   </table>
 
   <p>
     <alert>Our final exam is two hours long</alert>, starting at the beginning
-    of the Registrar's three-hour slot: 9:10 <ndash/> 11:10 AM for both
-    sections. Please arrive a few minutes early.
+    of the Registrar's three-hour slot: 1:30 <ndash/> 3:30 PM for MATH 13-1
+    and 9:10 <ndash/> 11:10 AM for MATH 13-2. Please arrive a few minutes
+    early.
   </p>
 
   <p>

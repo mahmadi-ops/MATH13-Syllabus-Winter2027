@@ -1,12 +1,33 @@
-# Claude workflow — MATH 13 Syllabus (Fall 2026)
+# Claude workflow — MATH 13 Syllabus (Winter 2027)
 
 PreTeXt article, published automatically on every push to `main`:
 
-- Website: https://mahmadi-ops.github.io/MATH13-Syllabus-Fall2026/
-- PDF: https://mahmadi-ops.github.io/MATH13-Syllabus-Fall2026/math13-syllabus-fall2026.pdf
+- Website: https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/
+- PDF: https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/math13-syllabus-winter2027.pdf
 
 Do **not** reorganize the sections, rename files, or restructure the article
 unless the instructor asks.
+
+This repo began (Dec 2026) as a copy of the Fall 2026 syllabus,
+`mahmadi-ops/MATH13-Syllabus-Fall2026`, which stays live at its own address
+and is not edited from here. What changed for Winter 2027:
+
+- Dates come from the Registrar's 2026-2027 undergraduate calendar: classes
+  Jan 4 to Mar 12, finals Mar 15 to 19, midterms on the Fridays of weeks 3,
+  6 and 9 (Jan 22, Feb 12, Mar 5).
+- Sections MATH 13-1 (MWF 1:00 PM) and 13-2 (MWF 10:30 AM), both in
+  O'Connor Hall 105; their final exam slots are copied from the Registrar's
+  Undergraduate Final Exams Schedule. Office hours are still to be
+  announced (marked TODO in `source/course-info.ptx`).
+- Grading is bare-bones at the instructor's request: three midterms (20
+  each), the final (30) and assignments (10), added up to 100, with no
+  dropped midterm and no bonus points. The subsection is `grade-calculator`
+  in `source/grading.ptx`, and `assets/grade-calculator.html` keeps its
+  scores in the browser under the key `math13-grade-calculator-winter2027`,
+  so they never mix with the Fall calculator on the same site.
+  `assets/grade-calculator-preview.png` is a screenshot of the calculator
+  showing its example (the PDF prints it with a QR code); retake it if the
+  calculator's look changes.
 
 Course materials are posted from the two companion repos, driven by the
 instructor's Posting Desk panel: completed lecture notes from

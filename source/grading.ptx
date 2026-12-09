@@ -17,22 +17,22 @@
         <row>
           <cell>Exam #1</cell>
           <cell>20</cell>
-          <cell>Friday, October 9 (week 3)</cell>
+          <cell>Friday, January 22 (week 3)</cell>
         </row>
         <row>
           <cell>Exam #2</cell>
           <cell>20</cell>
-          <cell>Friday, October 30 (week 6)</cell>
+          <cell>Friday, February 12 (week 6)</cell>
         </row>
         <row>
           <cell>Exam #3</cell>
           <cell>20</cell>
-          <cell>Friday, November 20 (week 9)</cell>
+          <cell>Friday, March 5 (week 9)</cell>
         </row>
         <row>
           <cell>Final Exam</cell>
           <cell>30</cell>
-          <cell>December 7 <ndash/> 11, scheduled by the Registrar</cell>
+          <cell>March 15 <ndash/> 19, scheduled by the Registrar</cell>
         </row>
         <row bottom="minor">
           <cell>Assignments</cell>
@@ -48,14 +48,15 @@
     </table>
 
     <p>
-      The final examination period is December 7 <ndash/> 11. The Registrar's
+      The final examination period is March 15 <ndash/> 19. The Registrar's
       Office schedules the final exam; the date and time for each section, as
       set by the Registrar, are copied in <xref ref="table-final-exam"/>.
     </p>
 
     <p>
-      Your lowest midterm exam score is dropped; see
-      <xref ref="drop-lowest-midterm" text="title"/>.
+      All three midterm exams count toward your grade: no exam score is
+      dropped, and there are no bonus points. See
+      <xref ref="grade-calculator" text="title"/>.
     </p>
 
     <p>
@@ -75,7 +76,7 @@
     </p>
 
     <p>
-      <em>Exam #1</em> (Friday, October 9) <mdash/> see
+      <em>Exam #1</em> (Friday, January 22) <mdash/> see
       <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/worksheet-review-problems-1.html">Review Problems #1</url>:
     </p>
 
@@ -97,7 +98,7 @@
     </p>
 
     <p>
-      <em>Exam #2</em> (Friday, October 30) <mdash/> see
+      <em>Exam #2</em> (Friday, February 12) <mdash/> see
       <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/worksheet-review-problems-2.html">Review Problems #2</url>:
     </p>
 
@@ -128,7 +129,7 @@
     </p>
 
     <p>
-      <em>Exam #3</em> (Friday, November 20) <mdash/> see
+      <em>Exam #3</em> (Friday, March 5) <mdash/> see
       <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/worksheet-review-problems-3.html">Review Problems #3</url>:
     </p>
 
@@ -177,104 +178,53 @@
     </p>
   </subsection>
 
-  <subsection xml:id="drop-lowest-midterm">
+  <subsection xml:id="grade-calculator">
     <title>Grade Calculator</title>
 
     <p>
-      Your lowest midterm exam score is dropped. Your best two midterms, out
-      of <m>40</m> points, are scaled to the full <m>60</m> midterm points, so
-      the midterms still count for <m>60\%</m> of your course grade:
+      Your course total is the sum of your scores on the five components in
+      <xref ref="table-components"/>, out of <m>100</m> points:
       <md>
-        \text{Midterm points} = \frac{\text{sum of your best two midterms}}{40}\times 60.
+        \text{Total} = \text{Exam 1} + \text{Exam 2} + \text{Exam 3} + \text{Final Exam} + \text{Assignments}.
       </md>
-      The final exam (<m>30</m> points) and the assignments (<m>10</m> points)
-      are unchanged, and your total out of <m>100</m> becomes a letter grade
-      with the percentage ranges in <xref ref="table-letter-grades"/>.
+      The three midterms are worth <m>20</m> points each, the final exam
+      <m>30</m> points, and the assignments <m>10</m> points. Your total
+      becomes a letter grade with the percentage ranges in
+      <xref ref="table-letter-grades"/>.
     </p>
 
-    <table xml:id="table-grade-drop-example">
-      <title>An example: from a C+ to a B+</title>
+    <table xml:id="table-grade-example">
+      <title>An example</title>
       <tabular halign="left" top="minor" bottom="minor">
         <col/>
-        <col halign="right"/>
         <col halign="right"/>
         <col halign="right"/>
         <row header="yes" bottom="minor">
           <cell>Component</cell>
           <cell>Score</cell>
-          <cell>Without the drop</cell>
-          <cell>With the drop</cell>
+          <cell>Points</cell>
         </row>
-        <row><cell>Exam #1</cell><cell><m>8/20</m></cell><cell><m>8</m></cell><cell>dropped</cell></row>
-        <row><cell>Exam #2</cell><cell><m>18/20</m></cell><cell><m>18</m></cell><cell><m>18</m></cell></row>
-        <row><cell>Exam #3</cell><cell><m>18/20</m></cell><cell><m>18</m></cell><cell><m>18</m></cell></row>
-        <row>
-          <cell>Midterm points (out of 60)</cell>
-          <cell/>
-          <cell><m>8 + 18 + 18 = 44</m></cell>
-          <cell><m>\frac{18 + 18}{40}\times 60 = 54</m></cell>
-        </row>
-        <row><cell>Final Exam</cell><cell><m>25/30</m></cell><cell><m>25</m></cell><cell><m>25</m></cell></row>
-        <row bottom="minor"><cell>Assignments</cell><cell><m>9/10</m></cell><cell><m>9</m></cell><cell><m>9</m></cell></row>
-        <row><cell>Total (out of 100)</cell><cell/><cell><m>78</m> (C+)</cell><cell><m>88</m> (B+)</cell></row>
+        <row><cell>Exam #1</cell><cell><m>16/20</m></cell><cell><m>16</m></cell></row>
+        <row><cell>Exam #2</cell><cell><m>18/20</m></cell><cell><m>18</m></cell></row>
+        <row><cell>Exam #3</cell><cell><m>15/20</m></cell><cell><m>15</m></cell></row>
+        <row><cell>Final Exam</cell><cell><m>25/30</m></cell><cell><m>25</m></cell></row>
+        <row bottom="minor"><cell>Assignments</cell><cell><m>9/10</m></cell><cell><m>9</m></cell></row>
+        <row><cell>Total (out of 100)</cell><cell/><cell><m>83</m> (B)</cell></row>
       </tabular>
     </table>
 
-    <p>
-      The best two midterms come to <m>36</m> out of <m>40</m>, which is
-      <m>90\%</m>, and that <m>90\%</m> counts for all <m>60</m> midterm
-      points. The weak first exam simply stops counting.
-    </p>
-
-    <p>
-      <alert>Exam #3 can be dropped only if you score at least <m>5/20</m> on it.</alert>
-      If you score below <m>5/20</m> on Exam #3, no midterm is dropped: all three
-      midterms count, out of <m>60</m> points, with no rescaling, and any bonus
-      points are added to that total, up to <m>60</m>. This does not apply to an
-      excused absence from Exam #3 arranged with me in advance.
-    </p>
-
-    <p>
-      <alert>Bonus points.</alert> Exam #3 (Friday, November 20) will
-      include an optional bonus question worth <m>6</m> points. It is on
-      four topics from the lecture notes that were already tested on
-      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/worksheet-exam-2.html">Exam #2</url>:
-      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-dot-product.html">The Dot Product</url>,
-      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-cross-product.html">The Cross Product</url>,
-      <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-lines-planes.html">Lines and Planes in Space</url>,
-      and <url href="https://mahmadi-ops.github.io/M13-Skeletal-Notes/sec-skel-geom-conics.html">Conic Sections</url>.
-      The bonus points are added to your midterm total <em>after</em> the
-      lowest midterm is dropped, so they count no matter which midterm is
-      dropped. Your midterm total cannot go above <m>40/40</m>.
-    </p>
-
-    <p>
-      For example, say your two counted midterms are <m>15/20</m> and
-      <m>17/20</m>, a total of <m>32/40</m>. If you solve the bonus question
-      completely correctly, your midterm total becomes <m>38/40</m>. Or say
-      you score <m>16/20</m> on Exam #1, <m>9/20</m> on Exam #2, and
-      <m>14/20</m> on Exam #3. Exam #2 is dropped, so your counted total is
-      <m>16 + 14 = 30/40</m>. If you solve the bonus question completely
-      correctly, your midterm total becomes <m>36/40</m>, even though Exam #2
-      itself was dropped.
-    </p>
-
     <figure xml:id="figure-grade-calculator">
-      <caption>Enter your scores to see your course grade with the lowest
-      midterm dropped and any bonus points added. If your Exam #3 score is
-      below <m>5/20</m>, no midterm is dropped, unless you tick the box for
-      an excused absence arranged in advance. Leave a box empty for an
-      exam you have not taken yet: empty boxes count as <m>0</m>, so the
-      total shown is the lowest the scores you entered can give, and your
-      letter grade appears once the three midterms, the final, and the
-      assignments are entered (the bonus points box is optional). While the final
+      <caption>Enter your scores to see your course grade. Leave a box empty
+      for an exam you have not taken yet: empty boxes count as <m>0</m>, so
+      the total shown is the lowest the scores you entered can give, and your
+      letter grade appears once all five scores are entered. While the final
       is still to come, the calculator lists the final exam score each letter
       grade needs. (In the PDF, scan the code to open the calculator on the
       course website.)</caption>
       <interactive xml:id="interactive-grade-calculator"
                    iframe="grade-calculator.html"
                    preview="grade-calculator-preview.png"
-                   width="100%" aspect="15:20"/>
+                   width="100%" aspect="15:16"/>
     </figure>
   </subsection>
 
