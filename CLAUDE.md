@@ -17,8 +17,8 @@ and is not edited from here. What changed for Winter 2027:
   6 and 9 (Jan 22, Feb 12, Mar 5).
 - Sections MATH 13-1 (MWF 1:00 PM) and 13-2 (MWF 10:30 AM), both in
   O'Connor Hall 105; their final exam slots are copied from the Registrar's
-  Undergraduate Final Exams Schedule. Office hours are still to be
-  announced (marked TODO in `source/course-info.ptx`).
+  Undergraduate Final Exams Schedule. Office hours are MWF 2:15 to
+  3:15 PM in Heafey 103.
 - Grading is bare-bones at the instructor's request: three midterms (20
   each), the final (30) and assignments (10), added up to 100, with no
   dropped midterm and no bonus points. The subsection is `grade-calculator`

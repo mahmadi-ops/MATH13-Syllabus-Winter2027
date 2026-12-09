@@ -106,9 +106,9 @@
     <title>Office Hours</title>
 
     <p>
-      The days, times, and room for office hours will be announced here
-      before the quarter begins. You do not need an appointment to come to
-      office hours; just drop in.
+      Office hours are held in <alert>Heafey 103</alert> on Mondays,
+      Wednesdays, and Fridays from 2:15 to 3:15 PM. You do not need an
+      appointment to come to office hours; just drop in.
     </p>
 
     <figure xml:id="fig-office-hours">
@@ -140,17 +140,27 @@
           <cell>Time</cell>
           <cell>Location</cell>
         </row>
-        <!-- TODO: Winter 2027 office hours: days, times, and room. -->
         <row>
-          <cell>To be announced</cell>
-          <cell></cell>
-          <cell></cell>
+          <cell>Monday</cell>
+          <cell>2:15 <ndash/> 3:15 PM</cell>
+          <cell>Heafey 103</cell>
+        </row>
+        <row>
+          <cell>Wednesday</cell>
+          <cell>2:15 <ndash/> 3:15 PM</cell>
+          <cell>Heafey 103</cell>
+        </row>
+        <row>
+          <cell>Friday</cell>
+          <cell>2:15 <ndash/> 3:15 PM</cell>
+          <cell>Heafey 103</cell>
         </row>
       </tabular>
     </table>
 
     <p>
-      Extra appointments can be requested; see
+      There are no office hours on Tuesdays or Thursdays. Extra appointments
+      can be requested; see
       <xref ref="faq-questions-outside-class" text="title"/>.
     </p>
   </subsection>

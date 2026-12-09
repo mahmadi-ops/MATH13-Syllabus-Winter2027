@@ -23,9 +23,8 @@
     <alert>The textbook is optional.</alert> You are not required to purchase
     it. In this course we will be using my lecture notes, which are posted on
     the
-    <!-- TODO: the "shorttitlelowercase.html" in this address looks like an  -->
-    <!-- unfilled PreTeXt placeholder from the lecture-notes project.       -->
-    <!-- Confirm the real landing page before the quarter starts.           -->
+    <!-- shorttitlelowercase.html is the real front page: it is the
+         xml:id of the book element in M13-Mehdi's source/main.ptx. -->
     <url href="https://mahmadi-ops.github.io/M13-Mehdi/shorttitlelowercase.html">MATH 13 course website</url>.
   </p>
 
