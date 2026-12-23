@@ -83,5 +83,9 @@
     <html>
       <css theme="default-modern"/>
       <baseurl href="https://mahmadi-ops.github.io/MATH13-Syllabus-Winter2027/"/>
+      <!-- Google Analytics 4 (anonymous visit counts).  One property covers -->
+      <!-- every book and syllabus on mahmadi-ops.github.io; reports split    -->
+      <!-- them by path.                                                      -->
+      <analytics google-gst="G-HLPGGP7XJ2"/>
     </html>
 </publication>
